@@ -1,0 +1,3 @@
+- entender las partes del parsing
+- elegir la gramática, sacar los tokens
+- empezar el código del parsing!
