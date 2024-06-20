@@ -1,12 +1,26 @@
 
+
+🌸 Empezado
+- [x] env: duplicar env
+- [ ] documentacion de built-ins - WIP
+- [ ] estructuras con listas... malloc o tamaño fijo?? 100 para todo!! - argumentos? lo malo es que los argumentos pueden ser string muy largos.
+- [x] pipex para luego: ejecucion de rutas abs y diferencias built-ins.
+
+pipe
+- [x] 1 nodo - solo un comando
+- [x] 1 nodo - infiles y outfiles (< << > >>)
+- [ ] mas de un nodo
+
+
+
+🌸 TO-DO
 - [ ] empezar el código del parsing! - juntas
   - elegir la gramática, sacar los tokens
-- [ ] estructuras con listas... malloc o tamaño fijo?? 100 para todo!!
-- [ ] pipex para luego: ejecucion de rutas abs y diferencias built-ins.
+  - 
 
-Next day
-- [ ] pipex con las nuevas estructuras
-- [ ] que el main funcione con el nuevo pipex
 
-- [ ] env: duplicar env
-- [ ] documentacion de built-ins
+🌵 Next day
+- terminar documentacion de built ins
+- pensar pipes
+- built-in: echo
+
