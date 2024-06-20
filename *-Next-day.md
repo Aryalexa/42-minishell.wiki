@@ -16,7 +16,8 @@ pipe
 🌸 TO-DO
 - [ ] empezar el código del parsing! - juntas
   - elegir la gramática, sacar los tokens
-  - 
+- [ ] built ins (+env)
+- [ ] signals
 
 
 🌵 Next day
