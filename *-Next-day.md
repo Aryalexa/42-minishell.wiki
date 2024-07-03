@@ -3,7 +3,8 @@
 🌸 Empezado
 - [x] env: duplicar env
 - [ ] documentacion de built-ins - WIP
-- [ ] estructuras con listas... malloc o tamaño fijo?? 100 para todo!! - argumentos? lo malo es que los argumentos pueden ser string muy largos.
+- [ ] estructuras con listas... malloc o tamaño fijo?? 100 para todo!! - 
+   - argumentos? numero de args fijo + los argumentos pueden ser tan largos como quieran
 - [x] pipex para luego: ejecucion de rutas abs y diferencias built-ins.
 
 pipe
