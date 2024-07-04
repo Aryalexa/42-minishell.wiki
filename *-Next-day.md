@@ -3,10 +3,12 @@
 🌸 Empezado
 - [x] env: duplicar env
 - [ ] documentacion de built-ins - WIP
-- [ ] estructuras con listas... malloc o tamaño fijo?? 100 para todo!! - 
+- [x] estructuras con listas... malloc o tamaño fijo?? 100 para todo!! - 
    - argumentos? numero de args fijo + los argumentos pueden ser tan largos como quieran
 - [x] pipex para luego: ejecucion de rutas abs y diferencias built-ins.
-
+- [x] parsing! - juntas
+  - elegir la gramática, sacar los tokens
+  - lexer, parser!
 pipe
 - [x] 1 nodo - solo un comando
 - [x] 1 nodo - infiles y outfiles (< << > >>)
@@ -15,8 +17,8 @@ pipe
 
 
 🌸 TO-DO
-- [ ] empezar el código del parsing! - juntas
-  - elegir la gramática, sacar los tokens
+- [ ] juntar prompt con el parser
+- [ ] juntar programa con exec
 - [ ] built ins (+env)
 - [ ] signals
 
