@@ -17,7 +17,7 @@ pipe
 
 
 🌸 TO-DO
-- [ ] juntar prompt con el parser
+- [x] juntar prompt con el parser
 - [ ] juntar programa con exec
 - [ ] built ins (+env)
 - [ ] signals
