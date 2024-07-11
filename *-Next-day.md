@@ -18,7 +18,7 @@ pipe
 
 🌸 TO-DO
 - [x] juntar prompt con el parser
-- [ ] casos extremos del parser
+- [x] casos extremos del parser
 - [ ] juntar programa con exec
 - [ ] built ins (+env)
 - [ ] signals
