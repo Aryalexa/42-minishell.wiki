@@ -20,6 +20,7 @@ pipe
 - [x] juntar prompt con el parser
 - [x] casos extremos del parser
 - [x] juntar programa con exec
+- [ ] leaks I
 - [ ] pipes
 - [ ] built ins (+env)
 - [ ] signals
