@@ -22,6 +22,8 @@ pipe
 - [x] juntar programa con exec
 - [x] leaks I
 - [x] pipes
+- [x] leaks II
+- [ ] heredoc
 - [ ] built ins (+env)
 - [ ] signals
 
