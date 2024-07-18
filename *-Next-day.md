@@ -12,7 +12,7 @@
 pipe
 - [x] 1 nodo - solo un comando
 - [x] 1 nodo - infiles y outfiles (< << > >>)
-- [ ] mas de un nodo
+- [x] mas de un nodo
 
 
 
@@ -20,14 +20,13 @@ pipe
 - [x] juntar prompt con el parser
 - [x] casos extremos del parser
 - [x] juntar programa con exec
-- [ ] leaks I
-- [ ] pipes
+- [x] leaks I
+- [x] pipes
 - [ ] built ins (+env)
 - [ ] signals
 
 
 🌵 Next day
 - terminar documentacion de built ins
-- pensar pipes
 - built-in: echo
 
