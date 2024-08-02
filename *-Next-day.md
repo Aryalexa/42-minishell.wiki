@@ -24,11 +24,16 @@ pipe
 - [x] pipes
 - [x] leaks II
 - [ ] heredoc
-- [ ] built ins (+env)
+- [ ] built-ins (+env)
+  - [x] echo
+  - [x] pwd
+  - [x] exit
+  - [x] env
+  - [ ] cd
 - [ ] signals
 
 
 🌵 Next day
 - terminar documentacion de built ins
-- built-in: echo
+- built-in: echo 
 
