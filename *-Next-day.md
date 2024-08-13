@@ -31,14 +31,17 @@ pipe
   - [x] env
   - [x] cd
   - [ ] export
-  - [ ] uunset
+  - [ ] unset
   - [ ] que los builtins puedan conectarse con pipes
 
 - [ ] signals
 
 
 🌵 Next day
-- error: > echo  "asas$USER er"
-  sale: asasDOLLAR
-  correcto: asasDOLLAR er
-
+- error: 
+```
+> echo  "asas$USER er"
+  
+sale: asasDOLLAR
+correcto: asasDOLLAR er
+```
