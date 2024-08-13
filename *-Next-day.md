@@ -32,6 +32,7 @@ pipe
   - [x] cd
   - [ ] export
   - [ ] uunset
+  - [ ] que los builtins puedan conectarse con pipes
 
 - [ ] signals
 
