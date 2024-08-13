@@ -37,6 +37,5 @@ pipe
 
 
 🌵 Next day
-- terminar documentacion de built ins
-- built-in: echo 
+- 
 
