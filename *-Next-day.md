@@ -38,5 +38,7 @@ pipe
 
 
 🌵 Next day
-- 
+- error: > echo  "asas$USER er"
+  sale: asasDOLLAR
+  correcto: asasDOLLAR er
 
