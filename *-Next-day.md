@@ -29,7 +29,7 @@ pipe
   - [x] pwd
   - [x] exit
   - [x] env
-  - [ ] cd
+  - [x] cd
   - [ ] export
   - [ ] uunset
 
