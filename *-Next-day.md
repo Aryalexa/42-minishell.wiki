@@ -30,6 +30,9 @@ pipe
   - [x] exit
   - [x] env
   - [ ] cd
+  - [ ] export
+  - [ ] uunset
+
 - [ ] signals
 
 
