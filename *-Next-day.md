@@ -38,11 +38,17 @@ pipe
 
 
 🌵 Next day
-- [ ] error dollar 
+- [x] error dollar 
 ```
 > echo  "asas$USER er"
   
 sale: asasDOLLAR
 correcto: asasDOLLAR er
+```
+
+- [ ] error dollar2
+```
+minishell> echo $""USER" abcdefghijklmn"
+
 ```
 - [x] error export - invalid values
