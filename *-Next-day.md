@@ -30,7 +30,7 @@ pipe
   - [x] exit
   - [x] env
   - [x] cd
-  - [ ] export
+  - [x] export
   - [ ] unset
   - [ ] que los builtins puedan conectarse con pipes
 
@@ -45,4 +45,4 @@ pipe
 sale: asasDOLLAR
 correcto: asasDOLLAR er
 ```
-- [ ] error export - invalid values
+- [x] error export - invalid values
