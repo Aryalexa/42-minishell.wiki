@@ -38,10 +38,11 @@ pipe
 
 
 🌵 Next day
-- error: 
+- [ ] error dollar 
 ```
 > echo  "asas$USER er"
   
 sale: asasDOLLAR
 correcto: asasDOLLAR er
 ```
+- [ ] error export - invalid values
