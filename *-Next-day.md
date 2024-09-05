@@ -24,6 +24,7 @@ pipe
 - [x] pipes
 - [x] leaks II
 - [ ] heredoc
+  - el contenido debe expandirse ($)
 - [ ] built-ins (+env)
   - [x] echo
   - [x] pwd
