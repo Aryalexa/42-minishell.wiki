@@ -47,9 +47,8 @@ sale: asasDOLLAR
 correcto: asasDOLLAR er
 ```
 
-- [ ] error dollar2
+- [ ] error dollar2: ignora USER en la siguiente linea
 ```
 minishell> echo $""USER" abcdefghijklmn"
-
 ```
 - [x] error export - invalid values
