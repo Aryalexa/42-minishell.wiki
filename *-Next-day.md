@@ -35,7 +35,7 @@ pipe
   - [x] export
   - [x] unset
 - [ ] que los builtins puedan conectarse con pipes
-
+- [ ] exit status
 - [ ] signals
 
 
