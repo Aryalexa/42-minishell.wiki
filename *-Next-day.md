@@ -23,8 +23,6 @@ pipe
 - [x] leaks I
 - [x] pipes
 - [x] leaks II
-- [ ] heredoc
-  - el contenido debe expandirse ($)
 - [x] expand
 - [x] built-ins (+env)
   - [x] echo
@@ -34,6 +32,8 @@ pipe
   - [x] cd
   - [x] export
   - [x] unset
+- [ ] heredoc
+  - el contenido debe expandirse ($)
 - [ ] que los builtins puedan conectarse con pipes
 - [ ] exit status
 - [ ] signals
