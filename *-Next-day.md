@@ -41,7 +41,7 @@ pipe
 brados explícitamente en tu Makefile.
 
 
-🌵 Next day
+🌵 Notas
 - [x] error dollar 
 ```
 > echo  "asas$USER er"
