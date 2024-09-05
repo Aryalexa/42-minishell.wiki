@@ -32,11 +32,13 @@ pipe
   - [x] cd
   - [x] export
   - [x] unset
-- [ ] heredoc
+- [ ] heredoc - review
   - el contenido debe expandirse ($)
 - [ ] que los builtins puedan conectarse con pipes
 - [ ] exit status
 - [ ] signals
+- [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
+brados explícitamente en tu Makefile.
 
 
 🌵 Next day
