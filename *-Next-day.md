@@ -55,3 +55,4 @@ correcto: asasDOLLAR er
 minishell> echo $""USER" abcdefghijklmn"
 ```
 - [x] error export - invalid values
+- [ ] instrucciones con # al principio
