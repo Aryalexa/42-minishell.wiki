@@ -36,9 +36,11 @@ pipe
 - [x] check pipes - ver link
   - `cat | cat | ls`
 - [ ] exit status ($?)
-  - guardar el status en el struct
-  - en el expand buscar el valor en el struct
-  - que devuelve si hay pipes? 1st? last? any?? --> el ultimo!
+  - [x] SEARCH: que devuelve si hay pipes? 1st? last? any?? --> el ultimo!
+  - [x] guardar el status en el struct
+  - [x] en el expand buscar el valor en el struct
+  - [ ] 1 node builtin
+  - [ ] status code for all builtins
 - [ ] heredoc - review
   - el contenido debe expandirse ($)
 - [ ] signals
@@ -61,3 +63,4 @@ minishell> echo $""USER" abcdefghijklmn"
 ```
 - [x] error export - invalid values
 - [ ] instrucciones con # al principio
+- [ ] leak con $?
