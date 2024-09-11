@@ -35,12 +35,13 @@ pipe
 - [x] que los builtins puedan conectarse con pipes
 - [x] check pipes - ver link
   - `cat | cat | ls`
-- [x] exit status ($?)
+- [ ] exit status ($?)
   - [x] SEARCH: que devuelve si hay pipes? 1st? last? any?? --> el ultimo!
   - [x] guardar el status en el struct
   - [x] en el expand buscar el valor en el struct
   - [x] 1 node builtin
   - [x] status code for all builtins
+  - [ ] status code for command not found
 - [ ] heredoc - review
   - prioridad del heredoc
   - el contenido debe expandirse ($)
