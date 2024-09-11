@@ -44,6 +44,7 @@ pipe
 - [ ] heredoc - review
   - prioridad del heredoc
   - el contenido debe expandirse ($)
+  - cat << 'EOF'
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
 brados explícitamente en tu Makefile.
