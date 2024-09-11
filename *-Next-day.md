@@ -32,15 +32,15 @@ pipe
   - [x] cd
   - [x] export
   - [x] unset
-- [ ] heredoc - review
-  - el contenido debe expandirse ($)
 - [x] que los builtins puedan conectarse con pipes
-- [ ] check pipes - ver link
+- [x] check pipes - ver link
   - `cat | cat | ls`
 - [ ] exit status ($?)
   - guardar el status en el struct
   - en el expand buscar el valor en el struct
   - que devuelve si hay pipes? 1st? last? any??
+- [ ] heredoc - review
+  - el contenido debe expandirse ($)
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
 brados explícitamente en tu Makefile.
