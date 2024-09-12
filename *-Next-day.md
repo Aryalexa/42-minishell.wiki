@@ -66,5 +66,5 @@ minishell> echo $""USER" abcdefghijklmn"
 ```
 - [x] error export - invalid values
 - [ ] instrucciones con # al principio
-- [ ] leak con $?
+- [x] leak con $?
 - [ ] tests with 🌼 --> manual test
