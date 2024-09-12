@@ -69,3 +69,4 @@ minishell> echo $""USER" abcdefghijklmn"
 - [x] leak con $?
 - [ ] tests with 🌼 --> manual test
 - [ ] export AA=$HOME$HOME
+- [ ] echo $USER.$HOMEhddfdf5.$HOME
