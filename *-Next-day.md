@@ -42,6 +42,7 @@ pipe
   - [x] 1 node builtin
   - [x] status code for all builtins
   - [x] status code for command not found
+- [ ] Los dolares se expandedn hasta encontrar un caracter alfanumerico ($USER. -> macastro.)
 - [ ] heredoc - review
   - [x] prioridad del heredoc
   - [ ] el contenido debe expandirse ($)
@@ -49,7 +50,6 @@ pipe
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
 brados explícitamente en tu Makefile.
-- [ ] Los dolares se expandedn hasta encontrar un caracter alfanumerico ($USER. -> macastro.)
 
 
 🌵 Notas
