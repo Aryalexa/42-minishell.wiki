@@ -43,12 +43,13 @@ pipe
   - [x] status code for all builtins
   - [x] status code for command not found
 - [ ] heredoc - review
-  - prioridad del heredoc
-  - el contenido debe expandirse ($)
+  - [x] prioridad del heredoc
+  - [ ] el contenido debe expandirse ($)
   - cat << 'EOF'
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
 brados explícitamente en tu Makefile.
+- [ ] Los dolares se expandedn hasta encontrar un caracter alfanumerico ($USER. -> macastro.)
 
 
 🌵 Notas
@@ -72,4 +73,4 @@ minishell> echo $""USER" abcdefghijklmn"
 
 - [ ] export AA=$HOME$HOME
 - [ ] echo $USER.$HOMEhddfdf5.$HOME
-- [ ] s | cat << a | echo hola | <<  a | << h cat > out | exit
+- [x] ls | cat << a | echo hola | <<  a | << h cat > out | exit
