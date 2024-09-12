@@ -42,7 +42,7 @@ pipe
   - [x] 1 node builtin
   - [x] status code for all builtins
   - [x] status code for command not found
-- [ ] Los dolares se expandedn hasta encontrar un caracter alfanumerico ($USER. -> macastro.)
+- [x] Los dolares se expandedn hasta encontrar un caracter alfanumerico ($USER. -> macastro.)
 - [ ] heredoc - review
   - [x] prioridad del heredoc
   - [ ] el contenido debe expandirse ($)
