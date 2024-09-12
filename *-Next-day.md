@@ -66,11 +66,5 @@ correcto: asasDOLLAR er
 minishell> echo $""USER" abcdefghijklmn"
 ```
 - [x] error export - invalid values
-- [ ] instrucciones con # al principio
 - [x] leak con $?
-- [ ] tests with 🌼 --> manual test
-
-
-- [ ] export AA=$HOME$HOME
-- [ ] echo $USER.$HOMEhddfdf5.$HOME
-- [x] ls | cat << a | echo hola | <<  a | << h cat > out | exit
+- tests with 🌼 --> manual test
