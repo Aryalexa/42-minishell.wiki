@@ -68,5 +68,8 @@ minishell> echo $""USER" abcdefghijklmn"
 - [ ] instrucciones con # al principio
 - [x] leak con $?
 - [ ] tests with 🌼 --> manual test
+
+
 - [ ] export AA=$HOME$HOME
 - [ ] echo $USER.$HOMEhddfdf5.$HOME
+- [ ] s | cat << a | echo hola | <<  a | << h cat > out | exit
