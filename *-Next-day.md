@@ -71,3 +71,16 @@ minishell> echo $""USER" abcdefghijklmn"
 - [x] leak con $?
 
 - tests with 🌼 --> manual test
+
+- [ ] expand - en comando y en heredoc
+```
+dkfgh$USER.
+dkfg$
+dkhf $"USER
+kdjfhg $"USER"
+jdfgh $ fg
+dfg $$
+df $
+"$ "
+```
+  - bash: `echo "$ "`
