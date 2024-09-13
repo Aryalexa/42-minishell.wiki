@@ -1,27 +1,26 @@
 
-
-🌸 Empezado
+🌸 TO-DO
 - [x] env: duplicar env
 - [x] documentacion de built-ins
 - [x] estructuras con listas... malloc o tamaño fijo?? 100 para todo!!
    - argumentos? numero de args fijo + los argumentos pueden ser tan largos como quieran
-- [x] pipex para luego: ejecucion de rutas abs y diferencias built-ins.
 - [x] parsing! - juntas
   - elegir la gramática, sacar los tokens
   - lexer, parser!
-pipe
-- [x] 1 nodo - solo un comando
-- [x] 1 nodo - infiles y outfiles (< << > >>)
-- [x] mas de un nodo
 
-
-
-🌸 TO-DO
 - [x] juntar prompt con el parser
 - [x] casos extremos del parser
 - [x] juntar programa con exec
 - [x] leaks I
 - [x] pipes
+  - [x] modificar el pipex
+    - [x] recibe struct, puede recibir uno o más comandos (antes era dos mínimo), modificar nombre general 
+  - [x] funcion: procesar inputs (< y <<) y outputs (> y >>) y crear el struct que recibe el pipex - dividir en subtareas!
+  - [x] 1 nodo - solo un comando
+  - [x] 1 nodo - infiles y outfiles (< << > >>)
+  - [x] mas de un nodo
+  - [x] ejecucion de rutas abs y diferencias built-ins.
+
 - [x] leaks II
 - [x] expand
 - [x] built-ins (+env)
@@ -53,6 +52,7 @@ brados explícitamente en tu Makefile.
 
 
 🌵 Notas
+
 - [x] error dollar 
 ```
 > echo  "asas$USER er"
@@ -67,4 +67,5 @@ minishell> echo $""USER" abcdefghijklmn"
 ```
 - [x] error export - invalid values
 - [x] leak con $?
+
 - tests with 🌼 --> manual test
