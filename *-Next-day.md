@@ -45,7 +45,7 @@
 - [ ] heredoc - review
   - [x] prioridad del heredoc
   - [ ] el contenido debe expandirse ($)
-  - [ ] `<< a | cat` hace heredoc, no le llega nada a cat
+  - [ ] `<< a | cat` funciona?
   - cat << 'EOF'
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
