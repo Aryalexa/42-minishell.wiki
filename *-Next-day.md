@@ -33,7 +33,7 @@
 - [x] que los builtins puedan conectarse con pipes
 - [x] check pipes - ver link
   - `cat | cat | ls`
-  - [ ] Los procesos de los pipes se jecutan en paralelo
+  - [x] Los procesos de los pipes se jecutan en paralelo
 - [x] exit status ($?)
   - [x] SEARCH: que devuelve si hay pipes? 1st? last? any?? --> el ultimo!
   - [x] guardar el status en el struct
@@ -45,7 +45,7 @@
 - [x] heredoc - review
   - [x] prioridad del heredoc
   - [x] el contenido debe expandirse ($)
-  - [ ] `<< a | cat` funciona?
+  - [x] `<< a | cat` funciona?
   - cat << 'EOF'
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
