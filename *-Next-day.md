@@ -42,9 +42,9 @@
   - [x] status code for all builtins
   - [x] status code for command not found
 - [x] Los dolares se expandedn hasta encontrar un caracter alfanumerico ($USER. -> macastro.)
-- [ ] heredoc - review
+- [x] heredoc - review
   - [x] prioridad del heredoc
-  - [ ] el contenido debe expandirse ($)
+  - [x] el contenido debe expandirse ($)
   - [ ] `<< a | cat` funciona?
   - cat << 'EOF'
 - [ ] signals
@@ -72,7 +72,7 @@ minishell> echo $""USER" abcdefghijklmn"
 
 - tests with 🌼 --> manual test
 
-- [ ] expand - en comando y en heredoc
+- [x] expand - en comando y en heredoc
 ```
 dkfgh$USER.
 dkfg$
@@ -83,4 +83,5 @@ dfg $$
 df $
 "$ "
 ```
-  - bash: `echo "$ "`
+  - [x] bash: `echo "$ "`
+- comprobar leaks de check_infiles (parser)
