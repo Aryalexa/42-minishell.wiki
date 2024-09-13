@@ -20,7 +20,6 @@
   - [x] 1 nodo - infiles y outfiles (< << > >>)
   - [x] mas de un nodo
   - [x] ejecucion de rutas abs y diferencias built-ins.
-
 - [x] leaks II
 - [x] expand
 - [x] built-ins (+env)
@@ -34,6 +33,7 @@
 - [x] que los builtins puedan conectarse con pipes
 - [x] check pipes - ver link
   - `cat | cat | ls`
+  - [ ] Los procesos de los pipes se jecutan en paralelo
 - [x] exit status ($?)
   - [x] SEARCH: que devuelve si hay pipes? 1st? last? any?? --> el ultimo!
   - [x] guardar el status en el struct
@@ -45,6 +45,7 @@
 - [ ] heredoc - review
   - [x] prioridad del heredoc
   - [ ] el contenido debe expandirse ($)
+  - [ ] `<< a | cat` hace heredoc, no le llega nada a cat
   - cat << 'EOF'
 - [ ] signals
 - [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
