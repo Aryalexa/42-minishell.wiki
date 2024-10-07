@@ -1,5 +1,10 @@
 ### FIX THIS ERRORS:
-- [ ] arreglar heredoc
+- [ ] arreglar heredoc:
+
+        minishell> << hola
+        > ho
+        minishell>
+
 - [ ] error en codigo error con exit en linea:
 
         minishell> cat | cat | ls | exit
