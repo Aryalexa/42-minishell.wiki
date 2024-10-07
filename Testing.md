@@ -1,7 +1,3 @@
-
-
-
-
 ### FIX THIS ERRORS:
 [ ] arreglar heredoc
 [ ] error en codigo error con exit en linea:
@@ -26,3 +22,20 @@
         declare -x c="C"
 
 [ ] gestionar segmentation al eliminar $PATH
+
+
+🍄 DONE
+- [x] error dollar 
+```
+> echo  "asas$USER er"
+  
+sale: asasDOLLAR
+correcto: asasDOLLAR er
+```
+
+- [x] error dollar2: ignora USER en la siguiente linea
+```
+minishell> echo $""USER" abcdefghijklmn"
+```
+- [x] error export - invalid values
+- [x] leak con $?
