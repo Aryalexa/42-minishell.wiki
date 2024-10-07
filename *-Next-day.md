@@ -84,4 +84,4 @@ df $
 "$ "
 ```
   - [x] bash: `echo "$ "`
-- [ ] comprobar leaks de check_infiles (parser)
+- [x] comprobar leaks de check_infiles (parser)
