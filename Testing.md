@@ -21,7 +21,7 @@
         declare -x b=""
         declare -x c="C"
 
-- al ejecutar ./minishell dentro de minishell deberá quedar así:
+- al ejecutar ./minishell dentro de minishell deberá quedar así: [#4](https://github.com/Aryalexa/42-minishell/issues/4)
 
         declare -x b=""
         declare -x c="C"
