@@ -1,5 +1,5 @@
 ### FIX THIS ERRORS:
-- [ ] arreglar comprobacion delimitador del heredoc:
+- [x] arreglar comprobacion delimitador del heredoc:
 
         minishell> << hola
         > ho
