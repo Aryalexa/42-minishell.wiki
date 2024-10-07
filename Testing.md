@@ -48,17 +48,16 @@
 
 - [x] gestionar segmentation al eliminar $PATH [#6](https://github.com/Aryalexa/42-minishell/issues/6)
 
-- [x] error dollar 
-```
-> echo  "asas$USER er"
-  
-sale: asasDOLLAR
-correcto: asasDOLLAR er
-```
+- [x] #1: error parseo del $
 
-- [x] error dollar2: ignora USER en la siguiente linea
-```
-minishell> echo $""USER" abcdefghijklmn"
-```
+        > echo  "asas$USER er"
+  
+    - sale: asasDOLLAR
+    - correcto: asasDOLLAR er
+
+- [x] #2: error parseo del $: ignora USER en la siguiente linea
+
+        minishell> echo $""USER" abcdefghijklmn"
+
 - [x] error export - invalid values
-- [x] leak con $?
+- [x] leaks con $?
