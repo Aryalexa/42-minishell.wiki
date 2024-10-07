@@ -1,8 +1,6 @@
 
 🌸 TO-DO
 - [ ] TESTING
-- [ ] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nom-
-brados explícitamente en tu Makefile.
 - [ ] bonus - wildcard?
 
 🌱 DONE
@@ -53,6 +51,7 @@ brados explícitamente en tu Makefile.
   - [x] `<< a | cat` funciona?
   - cat << 'EOF'
 - [x] signals implementadas
+- [x] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nombrados explícitamente en tu Makefile.
 
 🌵 NOTES
 
