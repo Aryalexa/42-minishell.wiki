@@ -1,5 +1,17 @@
 ### ISSUES FIXED:
 
+- [ ] Exec_exit must print exit 
+```
+minishell$ exit
+> exit
+```
+ - On this example, it wont print exit and wont exit
+```      
+minishell$ cat | cat | ls | exit
+>
+>
+```
+
 🍄 DONE
 
 - [x] Ctrl^C en descuadre de intro interactive y heredoc. [#1](https://github.com/Aryalexa/42-minishell/issues/1)
