@@ -53,7 +53,7 @@ brados explícitamente en tu Makefile.
   - cat << 'EOF'
 - [x] signals implementadas
 
-🌵 Notas
+🌵 NOTES
 
 - tests with 🌼 --> manual test
 - comprobar leaks de check_infiles (parser)
