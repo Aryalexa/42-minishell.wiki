@@ -1,6 +1,6 @@
 ### FIX THIS ERRORS:
-[ ] arreglar heredoc
-[ ] error en codigo error con exit en linea:
+- [ ] arreglar heredoc
+- [ ] error en codigo error con exit en linea:
 
         minishell> cat | cat | ls | exit
         minishell> echo $?
@@ -8,7 +8,7 @@
 
  (en bash: cat | cat | ls | exit te devuelve el exit status de la anterior instruccion)
 
-[ ] ejecutar scripts (./minishell)
+- [ ] ejecutar scripts (./minishell)
 
 - si nuestro export es asi:
         
@@ -21,7 +21,7 @@
         declare -x b=""
         declare -x c="C"
 
-[ ] gestionar segmentation al eliminar $PATH
+- [ ] gestionar segmentation al eliminar $PATH
 
 
 🍄 DONE
