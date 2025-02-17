@@ -1,7 +1,7 @@
 
 🌸 TO-DO
-- [ ] TESTING
-- [ ] bonus - wildcard?
+- [x] TESTING
+- [-] bonus - not done
 
 🌱 DONE
 - [x] env: duplicar env
@@ -51,9 +51,9 @@
   - [x] `<< a | cat` funciona?
   - cat << 'EOF'
 - [x] signals implementadas
-- [x] Todos los archivos fuente que necesitas para compilar tu proyecto deben estar nombrados explícitamente en tu Makefile.
+- [x] all src files written in the Makefile.
 
 🌵 NOTES
 
 - tests with 🌼 --> manual test
-- comprobar leaks de check_infiles (parser)
+- check leaks in check_infiles (parser)
